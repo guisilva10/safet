@@ -1,7 +1,11 @@
+import HeroSection from "@/app/_components/home/hero-section";
+import HowItsWork from "@/app/_components/home/how-its-work";
+
 export default function Page() {
   return (
-    <main className="bg-background flex h-screen items-center justify-center">
-      <div>Hello world!</div>
+    <main className="min-h-screen max-w-svw overflow-hidden">
+      <HeroSection />
+      <HowItsWork />
     </main>
   );
 }

@@ -1,4 +1,4 @@
-# Safet
+# Safety
 
 Um projeto moderno de autenticação e gerenciamento de usuários construído com as tecnologias mais recentes do ecossistema Web.
 

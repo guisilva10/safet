@@ -7,7 +7,7 @@ export default async function Page() {
   });
 
   return (
-    <main className="bg-background flex h-screen items-center justify-center">
+    <main>
       <div>Hello {session?.user?.name}</div>
     </main>
   );
